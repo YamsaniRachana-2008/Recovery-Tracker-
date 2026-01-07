@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recovery Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Recovery Tracker</h1>
+        <p class="subtitle">Track your daily recovery activities and progress</p>
+
+        <div class="input-section">
+            <input type="text" id="activityInput" placeholder="Enter recovery activity">
+            <button onclick="addActivity()">Add</button>
+        </div>
+
+        <ul id="activityList"></ul>
+
+        <div class="progress-box">
+            <p id="progressText">Completed: 0 / 0</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
